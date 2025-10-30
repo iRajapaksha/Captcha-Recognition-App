@@ -45,7 +45,7 @@ It processes grayscale captcha images, normalizes pixel values, and predicts the
 
 Clone the Repository
 ```bash
-git clone https://github.com/<your-username>/captcha-recognition-cnn.git
+git clone https://github.com/iRajapaksha/Captcha-Recognition-App.git
 cd captcha-recognition-cnn
 ```
 
@@ -73,6 +73,7 @@ streamlit run streamlit_app.py
 ```
 
 Frontend runs at 👉 http://localhost:8501
+![Captcha Recognition Demo](screenshots/frontend.png)
 
 ---
 
